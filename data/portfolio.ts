@@ -31,7 +31,7 @@ export const projects = [
     description:
       "Designed and engineered an immersive, asset-optimized showcase platform featuring scroll-driven animations.",
     imageUrl: "/af.design.png",
-    link: "https://graphics.aymanfahd.com",
+    link: "https://abrar-design-demo.vercel.app/",
     tags: [
       "Next.js",
       "TailwindCSS",
@@ -67,6 +67,14 @@ export const projects = [
     imageUrl: "/volunteering_platform.png",
     link: "https://volunteer.wasl4po.org/",
     tags: ["Laravel", "Vue.js", "MySQL", "RESTful Api", "Fullstack Developer"],
+  },
+  {
+    number: "05",
+    title: "Utilify",
+    description: " Free online developer and text utilities",
+    imageUrl: "/volunteering_platform.png",
+    link: "https://utilify.aymanfahd.com/",
+    tags: ["Nextjs"],
   },
 ];
 
